@@ -21,7 +21,7 @@ AndroidまたはiOSデバイスにUnity Remoteをインストールする。Unit
 1. Build Settingsでシーンを登録する
 1. Project Settingsでデバイスを選択する
 1. デバイスでUnity Remoteを起動する
-1. UnityエディターのPlayボタンを押す
+1. UnityエディターのPlayボタン![Playボタン](img/UnityToolbarPlay.png)を押す
 
 ## うまくいかない時のチェックポイント
 ### Windows編
