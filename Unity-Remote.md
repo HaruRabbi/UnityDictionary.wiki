@@ -10,5 +10,5 @@
   * iOSはiTunseをインストールすると、同時にドライバーがインストールされる
 * Unityエディターでリモートデバイスの設定がしてあるか
   * Editor Settings（[Edit]>[Project Settings]>[Editor]）を開き、Deviceが正しく設定
-* 実行するシーンが「Scene In Build」に含まれている
+* 実行するシーンが「Scene In Build」に含まれているか
   * Build Settings（[File]>[Build Settings]）の[Scene In Build]にシーン登録されているか確認する
