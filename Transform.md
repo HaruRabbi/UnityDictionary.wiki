@@ -1,4 +1,3 @@
-# Transform
 ## 概要
 Transformクラスは、Scene内のオブジェクトの位置と回転を制御するクラスです。
 
