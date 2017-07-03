@@ -9,7 +9,7 @@ Unityで用意されているクラスについて解説します。
 ## [[Transform|Transform]]
 <details><summary>プロパティ</summary>
 
-  * [[Transform.position|Transform.position]]
-  * [[Transform.rotation|Transform.rotation]]
+   * [[Transform.position|Transform.position]]
+   * [[Transform.rotation|Transform.rotation]]
 
 </details>
