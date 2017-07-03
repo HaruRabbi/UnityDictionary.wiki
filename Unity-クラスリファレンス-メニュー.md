@@ -5,5 +5,10 @@ Unityで用意されているクラスについて解説します。
 * Transform.positionの解説が見たい -> Transformの中にあるpositionをクリック。
 
 # 解説一覧(準備中)
-* **Transform**
-    * position
+
+<details><summary><b>Transform</b></summary>  
+
+  * .position
+  * .rotation
+
+</details>
