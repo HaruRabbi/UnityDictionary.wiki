@@ -8,7 +8,7 @@ Unityで用意されているクラスについて解説します。
 
 <details><summary><b>Transform</b></summary>  
 
-  * .position
-  * .rotation
+  * [[position|Transform.position]
+  * [[rotation|Transform.rotation]
 
 </details>
