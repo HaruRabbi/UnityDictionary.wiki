@@ -6,7 +6,7 @@ Unityで用意されているクラスについて解説します。
 
 # 解説一覧(準備中)
 
-<details><summary><b>Transform</b></summary>  
+<details><summary><b>[[Transform|Transform]]</b></summary>  
 
   * [[position|Transform.position]]
   * [[rotation|Transform.rotation]]
